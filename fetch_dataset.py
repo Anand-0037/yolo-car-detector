@@ -2,6 +2,8 @@ import os
 
 try:
     from kaggle.api.kaggle_api_extended import KaggleApi
+import utils.transport
+import utils.session
 except Exception:
     KaggleApi = None
 

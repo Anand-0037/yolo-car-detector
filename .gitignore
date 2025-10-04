@@ -1,5 +1,4 @@
 
-.vscode/
 .idea/
 
 # Virtual environments
@@ -40,8 +39,6 @@ Ultralytics/
 Thumbs.db
 
 # Environment files
-.env
-.env.local
 
 # Temporary files
 *.tmp
@@ -54,3 +51,5 @@ logs/
 ./kaggle/
 ./__pycache__/
 ~./
+config.bat
+node_modules
